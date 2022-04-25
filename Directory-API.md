@@ -2,4 +2,4 @@ See [Online Directory Overview](https://uchicago.service-now.com/it?id=kb_articl
 
 ## API
 * [[Directory API v1]]
-* [Directory API v2](https://bitbucket.org/uchicagoiam/public_dir/wiki/Directory%20API%20v2)
+* [[Directory API v2]]
