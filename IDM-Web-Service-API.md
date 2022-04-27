@@ -612,3 +612,86 @@ DELETE /IDM-ws/resources/okta/lock/${Id}
 Status: 200, Response Body: None
 
 Status: 404 (Not Found), Response Body:  JSON format
+
+# Temporary Accounts Creation and Maintenance
+## Create Temporary account
+```
+POST /IDM-ws/resources/temp/create
+```
+The following query parameters are supported:
+
+| Field Name | Field Definition | Field Type / Constraints | Required |
+| ---------- | ---------------- | ------------------------ | -------- |
+| firstname | The individual's first name | String | Yes |
+| lastname | The individual's last name | String | Yes |
+| middlename | The individual's middle name | String |  |
+| sponsorname | | String | Yes |
+| sponsoremail | | String | Yes |
+| sponsorphone | | String / NNNNNNNNNN |  |
+| sponsoraddress | | String |  |
+| email | | String | Yes |
+| phone | | String | |
+| address | | String | |
+| notes  | | String | |
+| sourceid  | | String | Yes |     
+| dob  | | String / mmddyyyy | Yes |        
+| expire  | expiration date. | String / mmddyyyy | Yes |       
+| hippa  | | String / "Yes" or "true"  | |
+| tagcnetid  | The tag's CNetID who've created the user.| String | Yes |     
+
+### Response
+Status: 200, JSON Object containing newly created user info.
+Status: 400, Bad request. 
+Status: 403, Forbidden.
+
+
+## Update Temporary Account
+ 
+```
+Put /IDM-ws/resources/temp/update/{identifier}/{id}
+```
+{identifier} is either "chicagoid" or "cnetid" string. {id} is the chicagoID or CNetID value.
+
+The following parameters are required:
+
+| Field Name | Field Definition | Field Type / Constraints | Required |
+| ---------- | ---------------- | ------------------------ | -------- |
+| tagcnetid | The tag's CNetID who've created the user | String | Yes |
+| expire | expiration date. New or current expiration date. | String / mmddyyyy | Yes |
+| sourceid |  | String | Yes |
+
+You can update any of the fields below for the account by including them in the parameters:
+
+
+| Field Name | Field Type / Constraints | Required |
+| ---------- |------------------------ | -------- |
+| firstname | String | Yes |
+| lastname | String | Yes |
+| expire  | expiration date | String / mmddyyyy | Yes | 
+| middlename | String |  |
+| sponsorname | String | Yes |
+| sponsoremail | String | Yes |
+| sponsorphone | String / NNNNNNNNNN |  |
+| sponsoraddress | String |  |
+| dob  | String / mmddyyyy | Yes |      
+
+### Response
+Status: 200, JSON Object containing the user info.
+Status: 400, Bad request. 
+Status: 403, Forbidden.  
+
+## Expire temporary Account
+```
+PUT /IDM-ws/resources/temp/expire/{identifier}/{id}
+```
+{identifier} is either "chicagoid" or "cnetid" string. {id} is the chicagoID or CNetID value.
+
+| Field Name | Field Definition | Field Type / Constraints | Required |
+| ---------- | ---------------- | ------------------------ | -------- |
+| tagcnetid | The tag's CNetID who've created the user | String | Yes |
+| sourceid |  | String | Yes |
+
+### Response
+Status: 200.
+Status: 400, Bad request. 
+Status: 403, Forbidden.  
