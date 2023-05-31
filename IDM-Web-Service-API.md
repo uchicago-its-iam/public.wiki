@@ -695,3 +695,24 @@ PUT /IDM-ws/resources/temp/expire/{identifier}/{id}
 Status: 200.
 Status: 400, Bad request. 
 Status: 403, Forbidden.  
+
+# Photo (TODO:)
+
+`GET /IDM-ws/resources/photo/${id}`
+
+## Input
+
+Content-Type: `application/x-www-form-urlencoded`
+
+| Field Name | Field Definition | Field Type / Constraints | Required |
+| ---------- | ---------------- | ------------------------ | -------- |
+| id | The ChicagoID to search on | String | YES |
+
+### Example
+```
+GET /IDM-ws/resources/photo/33333332D
+```
+
+## Response
+
+TODO:
