@@ -707,6 +707,7 @@ Content-Type: `application/x-www-form-urlencoded`
 | Field Name | Field Definition | Field Type / Constraints | Required |
 | ---------- | ---------------- | ------------------------ | -------- |
 | id | The ChicagoID to search on | String | YES |
+| TODO: inline | option | String | NO |
 
 ### Example
 ```
