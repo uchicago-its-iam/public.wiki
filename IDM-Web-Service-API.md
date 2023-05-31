@@ -707,13 +707,14 @@ Content-Type: `application/x-www-form-urlencoded`
 | Field Name | Field Definition | Field Type / Constraints | Required |
 | ---------- | ---------------- | ------------------------ | -------- |
 | id | The ChicagoID to search on | String | YES |
-| TODO: inline | option | String | TODO: |
+
+Query Parameter: inline
 
 ### Example
 ```
-TODO: GET /IDM-ws/resources/photo/33333332D
-TODO: GET /IDM-ws/resources/photo/33333332D?inline=false
-TODO: GET /IDM-ws/resources/photo/33333332D?inline=true
+GET /IDM-ws/resources/photo/33333332D
+GET /IDM-ws/resources/photo/33333332D?inline=false
+GET /IDM-ws/resources/photo/33333332D?inline=true
 ```
 
 ## Response
