@@ -719,4 +719,4 @@ GET /IDM-ws/resources/photo/33333332D?inline=true
 
 ## Response
 
-TODO:
+A jpeg photo. Setting "inline=true" displays the photo in a browser.
