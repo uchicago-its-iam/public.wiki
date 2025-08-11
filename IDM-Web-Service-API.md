@@ -413,6 +413,30 @@ Content-Type: `application/x-www-form-urlencoded`
 }
 ```
 
+# UCM - Reserve new reserved name 
+
+`POST /IDM-ws/resources/username/chicagoid/<chicagoid>/new`
+
+
+Example:
+
+`POST /IDM-ws/resources/username/chicagoid/70746496U/new`
+
+Content-Type: `application/x-www-form-urlencoded`
+
+
+| Field Name | Field Definition | Required |
+| ---------- | ---------------- | -------- |
+| username | username to reserve | YES |
+| namespaceid | The namespace to reserve the name in | YES |
+
+username - asampleusername
+namespaceid - 2
+
+Response: 
+200 ok if reservename successful
+409 if name exists elsewhere already with link to record where it is tied to.
+
 # Mail Resource
 The mail resource is is able to be used to look up mail information (destination, aliases, mail attribute) about a username or email address.
 It can also be used to add or remove aliases from a user or mailbox, mailing list, etc.
