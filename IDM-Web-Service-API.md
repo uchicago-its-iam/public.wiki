@@ -415,7 +415,7 @@ Content-Type: `application/x-www-form-urlencoded`
 
 # Reserve a new username 
 
-`POST /IDM-ws/resources/username/chicagoid/<chicagoid>/new`
+`POST /IDM-ws/resources/username/{identifierType}/{identifierValue}/new`
 
 
 Example:
@@ -431,10 +431,13 @@ Content-Type: `application/x-www-form-urlencoded`
 | namespaceid | The namespace to reserve the name in | YES |
 
 username - asampleusername
+
 namespaceid - 2
 
-Response: 
+****Response:****
+ 
 200 ok if reservename successful
+
 409 if name exists elsewhere already with link to record where it is tied to.
 
 # Mail Resource
