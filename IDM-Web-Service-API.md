@@ -413,7 +413,7 @@ Content-Type: `application/x-www-form-urlencoded`
 }
 ```
 
-# UCM - Reserve new reserved name 
+# Reserve a new username 
 
 `POST /IDM-ws/resources/username/chicagoid/<chicagoid>/new`
 
