@@ -38,7 +38,7 @@ To create a new individual the following fields should be sent to the server res
 | first_name | The individual's first name | String | YES |
 | middle_name | The individual's middle name | String | |
 | last_name | The indivdiual's last name | String | YES |
-| ssn | The SSN of the individual sent as a 9-digit number.  Dashes should be stripped | 9-character String of all digits NNNNNNNNN | YES |
+| ssn | The SSN of the individual sent as a 9-digit number.  Dashes should be stripped | 9-character String of all digits NNNNNNNNN | NO |
 | birthdate | The Date of Birth for the individual in the form of YYYYMMDD.  Dates should be 0-paded so January 1 2010 should be passed as 20100101 | 8-character string of digits NNNNNNNN | YES |
 
 ## Response
