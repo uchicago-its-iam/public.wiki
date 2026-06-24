@@ -723,7 +723,7 @@ Status: 200.
 Status: 400, Bad request. 
 Status: 403, Forbidden.  
 
-# Photo (TODO:)
+# Photo
 
 `GET /IDM-ws/resources/photo/${id}`
 
